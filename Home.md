@@ -1,3 +1,0 @@
-# UTFPR-PG LaTeX
-
-***
