@@ -19,6 +19,8 @@ Aqui estão listados alguns recursos que podem ser úteis durante o desenvolvime
 
 ## abnTeX2
 
+[Repositório do projeto abnTeX2](http://code.google.com/p/abntex2/)
+
 [Manual da classe abntex2](http://ctan.tche.br/macros/latex/contrib/abntex2/doc/abntex2.pdf)
 
 [Manual do pacote de referências abntex2cite](http://repositorios.cpai.unb.br/ctan/macros/latex/contrib/abntex2/doc/abntex2cite.pdf)
