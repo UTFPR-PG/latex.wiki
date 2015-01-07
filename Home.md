@@ -26,3 +26,7 @@ Aqui estão listados alguns recursos que podem ser úteis durante o desenvolvime
 [Manual do pacote de referências abntex2cite](http://repositorios.cpai.unb.br/ctan/macros/latex/contrib/abntex2/doc/abntex2cite.pdf)
 
 [Manual da classe memoir (utilizada por abntex2)](http://repositorios.cpai.unb.br/ctan/macros/latex/contrib/memoir/memman.pdf)
+
+## Outros
+
+[Denominação UTFPR em língua inglesa](http://www.utfpr.edu.br/estrutura-universitaria/couni/portarias/2006_deliberacoes/2006_del003_)
